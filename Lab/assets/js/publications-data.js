@@ -1,6 +1,12 @@
 // Auto-generated from publication.html. Regenerate this file whenever papers are added/edited/removed there.
 var PUBLICATION_ENTRIES = [
 	{
+		"title": "PIMVerse: Enabling Architectural Exploration of Data-Dependent Workloads on NDP Systems",
+		"venue": "IEEE Computer Architecture Letters (CAL) (Accepted)",
+		"authorsText": "Jongmin Kim, Dongwon Yang, Myung Kuk Yoon, and Yunho Oh",
+		"sortKey": 202610
+	},
+	{
 		"title": "Futurism: Accelerating K-Means Clustering on Embedded Systems via Vector Engines",
 		"venue": "IEEE Embedded Systems Letters (ESL) (Accepted)",
 		"authorsText": "Jaehyeok Ryu, Dowoong Kong, Yiseok Lee, Minseong Gil, Gunjae Koo, Myung Kuk Yoon*, and Yunho Oh*",
