@@ -13,6 +13,12 @@ var PUBLICATION_ENTRIES = [
 		"sortKey": 202609
 	},
 	{
+		"title": "Ariadne's Thread: Eliminating Address Translation Stalls for Efficient GPU-PIM Execution",
+		"venue": "The 33rd IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027), Salt Lake City, Utah, USA, March 20 - 24, 2027",
+		"authorsText": "Dongwon Yang, Jongmin Kim, Chang Hyun Park, Myung Kuk Yoon, and Yunho Oh",
+		"sortKey": 202703
+	},
+	{
 		"title": "Make Every Batch Count: Fault Entry Merging for Efficient Batching in Unified Virtual Memory",
 		"venue": "The 59th IEEE/ACM International Symposium on Microarchitecture (MICRO 2026), Athens, Greece, Oct. 31 - Nov. 4, 2026",
 		"authorsText": "Jane Rhee†, SeJin Park†, Gunjae Koo, Yunho Oh, and Myung Kuk Yoon",
