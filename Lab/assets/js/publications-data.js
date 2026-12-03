@@ -19,6 +19,18 @@ var PUBLICATION_ENTRIES = [
 		"sortKey": 202703
 	},
 	{
+		"title": "Scheduling Strategy Analysis for Complex-Valued Neural Networks on Scale-Out Architecture",
+		"venue": "The 26th International Conference on Electronics, Information and Communication (ICEIC 2027), Fukuoka, Japan, Jan. 24 - 27, 2027",
+		"authorsText": "Siyeon Kang and Myung Kuk Yoon",
+		"sortKey": 202701
+	},
+	{
+		"title": "COIL: Combination-Free CGEMV on HBM-PIM via Interleaved Data Layout",
+		"venue": "The 26th International Conference on Electronics, Information and Communication (ICEIC 2027), Fukuoka, Japan, Jan. 24 - 27, 2027",
+		"authorsText": "Youngseo Hwang, Minkyoung Lee, Thu Trang Tran, and Myung Kuk Yoon",
+		"sortKey": 202701
+	},
+	{
 		"title": "Make Every Batch Count: Fault Entry Merging for Efficient Batching in Unified Virtual Memory",
 		"venue": "The 59th IEEE/ACM International Symposium on Microarchitecture (MICRO 2026), Athens, Greece, Oct. 31 - Nov. 4, 2026",
 		"authorsText": "Jane Rhee†, SeJin Park†, Gunjae Koo, Yunho Oh, and Myung Kuk Yoon",
