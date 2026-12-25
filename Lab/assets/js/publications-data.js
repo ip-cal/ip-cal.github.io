@@ -3,7 +3,7 @@ var PUBLICATION_ENTRIES = [
 	{
 		"title": "PIMVerse: Enabling Architectural Exploration of Data-Dependent Workloads on NDP Systems",
 		"venue": "IEEE Computer Architecture Letters (CAL) (Accepted)",
-		"authorsText": "Jongmin Kim, Dongwon Yang, Myung Kuk Yoon, and Yunho Oh",
+		"authorsText": "Jongmin Kim, Dongwon Yang, Myung Kuk Yoon*, and Yunho Oh*",
 		"sortKey": 202610
 	},
 	{
