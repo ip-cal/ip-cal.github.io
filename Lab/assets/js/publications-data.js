@@ -2,15 +2,15 @@
 var PUBLICATION_ENTRIES = [
 	{
 		"title": "PIMVerse: Enabling Architectural Exploration of Data-Dependent Workloads on NDP Systems",
-		"venue": "IEEE Computer Architecture Letters (CAL) (Accepted)",
+		"venue": "IEEE Computer Architecture Letters (CAL), Vol. 25, Issue 2, pp. 476 - 479, November 2026",
 		"authorsText": "Jongmin Kim, Dongwon Yang, Myung Kuk Yoon*, and Yunho Oh*",
-		"sortKey": 202610
+		"sortKey": 202611
 	},
 	{
 		"title": "Futurism: Accelerating K-Means Clustering on Embedded Systems via Vector Engines",
 		"venue": "IEEE Embedded Systems Letters (ESL) (Accepted)",
 		"authorsText": "Jaehyeok Ryu, Dowoong Kong, Yiseok Lee, Minseong Gil, Gunjae Koo, Myung Kuk Yoon*, and Yunho Oh*",
-		"sortKey": 202609
+		"sortKey": 202612
 	},
 	{
 		"title": "Ariadne's Thread: Eliminating Address Translation Stalls for Efficient GPU-PIM Execution",
